@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_sg_applet_launcher_m2m_section">
+    <sys_sg_applet_launcher_m2m_section action="INSERT_OR_UPDATE">
+        <applet_launcher display_value="Scripting Tasks">e3543e2b830322106a65f829feaad3d1</applet_launcher>
+        <order/>
+        <section display_value="Questions">f754766b830322106a65f829feaad3ae</section>
+        <sys_class_name>sys_sg_applet_launcher_m2m_section</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-08-05 10:05:08</sys_created_on>
+        <sys_id>bb54766b830322106a65f829feaad3af</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Scripting Tasks" source="x_512121_scripting">ebd376a7830322106a65f829feaad3d2</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Scripting Tasks">ebd376a7830322106a65f829feaad3d2</sys_scope>
+        <sys_update_name>sys_sg_applet_launcher_m2m_section_bb54766b830322106a65f829feaad3af</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-08-05 10:05:08</sys_updated_on>
+    </sys_sg_applet_launcher_m2m_section>
+</record_update>

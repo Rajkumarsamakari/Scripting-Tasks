@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_sg_applet_launcher">
+    <sys_sg_applet_launcher action="INSERT_OR_UPDATE">
+        <access_control_type>user_roles</access_control_type>
+        <active>true</active>
+        <available_offline>true</available_offline>
+        <header_button/>
+        <header_titles/>
+        <hide_empty_sections>true</hide_empty_sections>
+        <name>Scripting Tasks</name>
+        <required_roles>x_512121_scripting.student,x_512121_scripting.mentor</required_roles>
+        <search_config/>
+        <sys_class_name>sys_sg_applet_launcher</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-08-05 10:05:07</sys_created_on>
+        <sys_id>e3543e2b830322106a65f829feaad3d1</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Scripting Tasks</sys_name>
+        <sys_package display_value="Scripting Tasks" source="x_512121_scripting">ebd376a7830322106a65f829feaad3d2</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Scripting Tasks">ebd376a7830322106a65f829feaad3d2</sys_scope>
+        <sys_update_name>sys_sg_applet_launcher_e3543e2b830322106a65f829feaad3d1</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-08-05 10:05:07</sys_updated_on>
+        <title>Scripting Tasks</title>
+    </sys_sg_applet_launcher>
+</record_update>

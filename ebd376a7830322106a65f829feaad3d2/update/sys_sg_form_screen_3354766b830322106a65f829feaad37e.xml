@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_sg_form_screen">
+    <sys_sg_form_screen action="INSERT_OR_UPDATE">
+        <alert/>
+        <available_offline>true</available_offline>
+        <data_item/>
+        <description/>
+        <dynamic_prefetch_count/>
+        <empty_state/>
+        <fetch_type>not_required</fetch_type>
+        <filter/>
+        <hide_filters>false</hide_filters>
+        <hide_screen_name>false</hide_screen_name>
+        <icon display_value="icon-Address-Book">eb543e2b830322106a65f829feaad3d0</icon>
+        <item_view/>
+        <name>Questions Form Screen</name>
+        <override_context_with_data_item>false</override_context_with_data_item>
+        <parameter_screen/>
+        <roles_override/>
+        <segments_height>medium</segments_height>
+        <segments_min_width>medium</segments_min_width>
+        <sys_class_name>sys_sg_form_screen</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-08-05 10:05:08</sys_created_on>
+        <sys_id>3354766b830322106a65f829feaad37e</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Questions Form Screen</sys_name>
+        <sys_package display_value="Scripting Tasks" source="x_512121_scripting">ebd376a7830322106a65f829feaad3d2</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Scripting Tasks">ebd376a7830322106a65f829feaad3d2</sys_scope>
+        <sys_update_name>sys_sg_form_screen_3354766b830322106a65f829feaad37e</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-08-05 10:05:08</sys_updated_on>
+        <table>x_512121_scripting_questions</table>
+        <use_view_config>true</use_view_config>
+        <view_config display_value="Questions Detail Screen View Config">e754766b830322106a65f829feaad370</view_config>
+    </sys_sg_form_screen>
+    <sys_translated_text action="delete_multiple" query="documentkey=3354766b830322106a65f829feaad37e"/>
+</record_update>
